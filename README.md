@@ -32,6 +32,11 @@ The showcase is a design reference; it is not a production app or evidence that 
 
 - [`ShopHere - Claude Code project prompt.md`](ShopHere%20-%20Claude%20Code%20project%20prompt.md) — the full product brief, requirements, and proposed phased workflow.
 - [`Shop_by_Ear_screens_small.html`](Shop_by_Ear_screens_small.html) — the standalone prototype screen showcase.
+- [`docs/system/README.md`](docs/system/README.md): the integrated system design (architecture, the ten pillars, reconciled decisions, open decisions, phase plan).
+- [`docs/system/agent-architecture.md`](docs/system/agent-architecture.md): agent, tools, injection guard and failure recovery.
+- [`docs/system/platform.md`](docs/system/platform.md): deployment, key handling, catalogues, performance and security headers.
+- [`docs/system/trust-and-ux.md`](docs/system/trust-and-ux.md): privacy and compliance, personalization, and the UI spec (Adire Blue direction).
+- [`design/shophere-prototype.html`](design/shophere-prototype.html): the redesigned, clickable UI prototype (simulated data, no network calls), with self-hosted fonts in `design/fonts/` and screenshots in `design/screenshots/`.
 
 ## Status and next work
 
